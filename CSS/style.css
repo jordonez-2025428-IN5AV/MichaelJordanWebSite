@@ -1,0 +1,279 @@
+/* --- Reseteo y Base --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* --- Navegación --- */
+header {
+    background: #000;
+    color: #fff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid #ce1141;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #ce1141;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ce1141;
+}
+
+/* --- Sección Hero --- */
+.hero {
+    height: 70vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1519861531158-286d946274e0?auto=format&fit=crop&q=80&w=1200') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 5rem;
+    margin-bottom: 10px;
+    letter-spacing: 5px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+.btn {
+    display: inline-block;
+    background: #ce1141;
+    color: #fff;
+    padding: 12px 35px;
+    text-decoration: none;
+    margin-top: 30px;
+    border-radius: 2px;
+    font-weight: bold;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.btn:hover {
+    background: #000;
+    transform: scale(1.05);
+}
+
+/* --- Posts y Secciones --- */
+.blog-post {
+    background: #fff;
+    padding: 40px;
+    margin-top: -60px;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.post-header h2 {
+    font-size: 2.5rem;
+    color: #111;
+}
+
+.date {
+    color: #ce1141;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Sección Featured (The Last Dance) */
+.featured-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin: 80px 0;
+    align-items: center;
+}
+
+.featured-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.featured-text h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.featured-image img {
+    width: 100%;
+    border-radius: 4px;
+    box-shadow: 15px 15px 0px #ce1141;
+}
+
+.highlight-list {
+    list-style: none;
+    margin-top: 25px;
+}
+
+.highlight-list li {
+    background: #f4f4f4;
+    margin-bottom: 12px;
+    padding: 15px;
+    border-left: 6px solid #ce1141;
+    font-weight: bold;
+}
+
+/* --- Bloque de Cita --- */
+.quote-block {
+    background: #111;
+    color: #fff;
+    padding: 80px 40px;
+    text-align: center;
+    margin: 80px 0;
+    border-radius: 4px;
+    position: relative;
+}
+
+blockquote {
+    font-size: 1.6rem;
+    font-style: italic;
+    max-width: 850px;
+    margin: auto;
+}
+
+cite {
+    display: block;
+    margin-top: 25px;
+    font-weight: bold;
+    color: #ce1141;
+    font-style: normal;
+}
+
+/* --- Zapatillas --- */
+.sneakers-preview {
+    margin: 80px 0;
+    text-align: center;
+}
+
+.sneaker-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.sneaker-item {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    transition: all 0.3s;
+}
+
+.sneaker-item:hover {
+    border-color: #ce1141;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.img-placeholder {
+    background: #222;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    color: #fff;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+/* --- Estadísticas --- */
+.grid-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 60px 0;
+}
+
+.stat-card {
+    background: #000;
+    color: #fff;
+    padding: 50px 20px;
+    text-align: center;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.stat-card h3 {
+    font-size: 3rem;
+    color: #ce1141;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 50px;
+    background: #000;
+    color: #777;
+    margin-top: 80px;
+    border-top: 5px solid #ce1141;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 3rem; }
+    .navbar { flex-direction: column; }
+    .nav-links { margin-top: 15px; }
+}
